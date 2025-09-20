@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>imgs/boy.png</file>
+        <file>imgs/default_profile.png</file>
+        <file>imgs/icon.png</file>
+        <file>imgs/man.png</file>
+        <file>imgs/panda.png</file>
+        <file>imgs/server_icon.png</file>
+        <file>imgs/sir.png</file>
+        <file>imgs/woman.png</file>
+        <file>imgs/account.png</file>
+        <file>imgs/password.png</file>
+        <file>imgs/background.gif</file>
+        <file>imgs/face.png</file>
+        <file>imgs/down.png</file>
+        <file>imgs/check.png</file>
+        <file>imgs/cross.png</file>
+        <file>imgs/search.png</file>
+    </qresource>
+</RCC>

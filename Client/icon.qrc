@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/check.png</file>
+        <file>icon/cross.png</file>
+        <file>icon/client_icon.png</file>
+        <file>icon/face.png</file>
+        <file>icon/down.png</file>
+    </qresource>
+</RCC>
